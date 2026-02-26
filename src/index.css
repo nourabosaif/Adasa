@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: #F26611;
+} 
+
+body{
+
+  font-family: "Tajawal", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  background-color:#0A0A0A;
+  
+}
+
+@layer utilities {
+
+    .container{
+       @apply mx-auto;
+
+    }
+    .active{
+      @apply bg-primary rounded-4xl text-white px-5 py-2;
+    }
+   
+}
+
